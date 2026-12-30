@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 2 problems · 0 labs · 0 math · 0 intuition
+**3** solved · 3 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Check Linear Independence of Vectors](https://www.deep-ml.com/problems/331) | easy | 2026-12-30 | [solution](problems/0331-check-linear-independence-of-vectors) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-27 | [solution](problems/0001-matrix-vector-dot-product) |
+| [Random Rotation Matrix and a Rotation Layer](https://www.deep-ml.com/problems/1190) | easy | 2026-12-30 | [solution](problems/1190-random-rotation-matrix-and-a-rotation-layer) |
 
 ---
 
